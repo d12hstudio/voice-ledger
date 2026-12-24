@@ -13,6 +13,7 @@
 <ul>
 <li>로그인은 선택입니다. 여러 폰의 기록을 맞추거나 친구와 여행을 같이 쓸 때만 필요합니다.</li>
 <li>저장하는 것: 이메일 주소, 로그인 식별자, Google 계정이 주는 이름과 프로필 사진 주소, 여행 이름과 날짜, 쓴 돈과 현금 기록, 여행에서 쓰는 이름.</li>
+<li>이용권을 산 여행은 이용권을 샀다는 것도 함께 저장합니다. 다른 폰에서도 이용권을 쓸 수 있게 하기 위해서입니다.</li>
 <li>쓰는 목적: 로그인, 폰 사이 기록 맞추기, 같이 쓰는 여행 보여 주기.</li>
 <li>같은 여행에 초대한 사람은 그 여행의 기록과 이름을 볼 수 있습니다.</li>
 <li>보관: Supabase의 서울 서버에 보관합니다. 계정을 지우면 계정과 내가 만든 여행을 지웁니다. 다른 사람이 만든 여행에 적은 기록은 그 여행에 남습니다.</li>
@@ -28,9 +29,13 @@
 <li>사진의 글자는 폰 안에서 읽습니다. 사진과 읽은 글자를 운영자나 AI 회사로 보내지 않습니다.</li>
 <li>글자를 읽는 Google ML Kit은 기기 종류, 운영체제, 앱 버전, 설치마다 붙는 식별자, 처리 시간, 오류 코드 같은 사용 정보를 Google로 보낼 수 있습니다. 사진 내용은 들어가지 않습니다.</li>
 </ul>
+<h2>이용권 결제</h2>
+<ul>
+<li>결제는 Apple 또는 Google이 처리합니다. 운영자는 카드 정보를 받지 않습니다. 산 이용권은 폰에 적어 둡니다.</li>
+</ul>
 <h2>환율</h2>
 <ul>
-<li>환율을 받으려고 open.er-api.com에 합계 통화 이름을 보냅니다. 인터넷 연결의 특성상 IP 주소가 전달됩니다. 기록은 보내지 않습니다.</li>
+<li>환율을 받으려고 open.er-api.com에 기준 통화 이름을 보냅니다. 인터넷 연결의 특성상 IP 주소가 전달됩니다. 기록은 보내지 않습니다.</li>
 </ul>
 <h2>백업과 내보내기</h2>
 <ul>
@@ -57,6 +62,7 @@
 <ul>
 <li>Signing in is optional. You need it only to sync between phones or share a trip with friends.</li>
 <li>What we store: your email address, a sign-in identifier, the name and profile picture address your Google account provides, trip names and dates, your spending and cash records, and the name you use in a trip.</li>
+<li>If you bought a pass for a trip, we also store that, so you can use the pass on your other phones.</li>
 <li>Why: to sign you in, keep your phones in sync and show shared trips.</li>
 <li>People you invite to a trip can see that trip's records and names.</li>
 <li>The data is kept on Supabase servers in Seoul, South Korea. Deleting your account deletes the account and the trips you created. Records you added to someone else's trip stay in that trip.</li>
@@ -71,6 +77,10 @@
 <ul>
 <li>Text in photos is read on your phone. We don't send the photo or the text to ourselves or to any AI company.</li>
 <li>Google ML Kit, which reads the text, may send usage information to Google, such as device model, operating system, app version, a per-installation identifier, processing time and error codes. It does not include the photo's contents.</li>
+</ul>
+<h2>Pass purchases</h2>
+<ul>
+<li>Apple or Google handles the payment. We never receive your card details. The pass you bought is saved on your phone.</li>
 </ul>
 <h2>Exchange rates</h2>
 <ul>
