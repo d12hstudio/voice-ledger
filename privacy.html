@@ -3,7 +3,7 @@
 <title>워키캐시 개인정보 처리방침</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <h1>워키캐시 개인정보 처리방침</h1>
-<p class="note">시행일: 2026-12-23. 운영자: d12h studio. 연락처: d12hstudio+voiceledger@gmail.com. 한국어 본문이 정본입니다. <a href="#en">English</a></p>
+<p class="note">시행일: 2026-12-28. 운영자: d12h studio. 연락처: d12hstudio+voiceledger@gmail.com. 한국어 본문이 정본입니다. <a href="#en">English</a></p>
 <h2>로그인하지 않을 때</h2>
 <ul>
 <li>여행, 쓴 돈, 현금 기록은 이 폰에만 저장합니다. 운영자는 볼 수 없습니다.</li>
@@ -24,6 +24,13 @@
 <li>말한 내용은 폰의 음성 인식 기능이 글자로 바꿉니다. 폰과 언어에 따라 소리가 Apple 또는 Google 서버로 갈 수 있습니다. 운영자는 소리를 받거나 저장하지 않습니다.</li>
 <li>마이크는 말하기를 눌렀을 때만 씁니다.</li>
 <li>워치에서 말하면 워치가 글자로 바꿔 내 폰으로 보냅니다. 현금 잔액과 기록 결과도 폰과 워치 사이에서만 오갑니다. 운영자는 받지 않습니다.</li>
+</ul>
+<h2>AI로 알아듣기 (선택, 한국어)</h2>
+<ul>
+<li>동의해서 켠 경우에만 씁니다. 켜지 않아도 앱은 그대로 쓸 수 있고, 설정에서 언제든 끌 수 있습니다.</li>
+<li>보내는 것: 폰이 알아듣지 못한 말 한 문장의 글자(카드번호로 보이는 숫자는 지움)와 횟수를 세는 임의의 기기 번호. 소리와 기록 목록은 보내지 않습니다.</li>
+<li>받는 곳: Supabase(서울) 서버를 거쳐 OpenRouter(미국)와 AI 회사 TypeSafe(해외). 말한 뜻을 고르는 데만 쓰며, 보낸 문장을 저장하지 않는 조건(zero data retention)으로 요청합니다.</li>
+<li>운영자는 문장을 저장하지 않습니다. 남용을 막으려고 기기 번호, 알아볼 수 없게 바꾼 IP 주소, 요청 시각만 서버에 적고, 30일이 지난 것은 다음 요청 때 지웁니다.</li>
 </ul>
 <h2>영수증과 결제 내역 사진</h2>
 <ul>
@@ -54,7 +61,7 @@
 
 <h1 id="en" lang="en">walkie-cashie privacy policy</h1>
 <div lang="en">
-<p class="note">Effective 2026-12-23. Operator: d12h studio. Contact: d12hstudio+voiceledger@gmail.com. The Korean text above is the authoritative version.</p>
+<p class="note">Effective 2026-12-28. Operator: d12h studio. Contact: d12hstudio+voiceledger@gmail.com. The Korean text above is the authoritative version.</p>
 <h2>If you don't sign in</h2>
 <ul>
 <li>Your trips, spending and cash records are stored only on your phone. We can't see them.</li>
@@ -75,6 +82,13 @@
 <li>Your phone's speech recognition turns what you say into text. Depending on the phone and language, the audio may go to Apple or Google servers. We never receive or store the audio.</li>
 <li>The microphone is used only after you tap to talk.</li>
 <li>When you speak on your watch, the watch turns it into text and sends it to your phone. Your cash balance and the saved result also travel only between your phone and watch. We never receive them.</li>
+</ul>
+<h2>AI understanding (optional, Korean only)</h2>
+<ul>
+<li>Used only if you agree and turn it on. The app works without it, and you can turn it off in Settings at any time.</li>
+<li>What is sent: the text of the one sentence your phone could not understand (digits that look like card numbers removed) and a random device ID used to count requests. No audio and no list of your records.</li>
+<li>Where: through our Supabase server in Seoul to OpenRouter (United States) and the AI company TypeSafe (outside South Korea). It is used only to work out what you meant, and we ask for zero data retention.</li>
+<li>We don't store the sentence. To prevent abuse, our server notes only the device ID, a scrambled form of your IP address and the time of the request. Entries older than 30 days are removed at the next request.</li>
 </ul>
 <h2>Photos of receipts and payment history</h2>
 <ul>
