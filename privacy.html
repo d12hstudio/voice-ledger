@@ -3,7 +3,7 @@
 <title>워키캐시 개인정보 처리방침</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <h1>워키캐시 개인정보 처리방침</h1>
-<p class="note">시행일: 2026-12-31. 운영자: d12h studio. 연락처: d12hstudio+voiceledger@gmail.com. 한국어 본문이 정본입니다. <a href="#en">English</a></p>
+<p class="note">시행일: 2027-01-01. 운영자: d12h studio. 연락처: d12hstudio+voiceledger@gmail.com. 한국어 본문이 정본입니다. <a href="#en">English</a></p>
 <h2>로그인하지 않을 때</h2>
 <ul>
 <li>여행, 쓴 돈, 현금 기록은 이 폰에만 저장합니다. 운영자는 볼 수 없습니다.</li>
@@ -30,9 +30,9 @@
 <h2>향상된 음성인식 (선택, 한국어, AI 사용)</h2>
 <ul>
 <li>동의해서 켠 경우에만 씁니다. 켜지 않아도 앱은 그대로 쓸 수 있고, 설정에서 언제든 끌 수 있습니다.</li>
-<li>보내는 것: 폰이 알아듣지 못했거나 고치는 말 같은 한 문장의 글자(카드번호로 보이는 숫자는 지움)와 횟수를 세는 임의의 기기 번호. 직전 기록이 지출이고 고치는 말 같거나 폰이 못 알아들었으면, 바로 앞 기록 하나의 이름, 금액, 통화, 결제 수단(카드·현금)도 보냅니다. 소리와 다른 기록은 보내지 않습니다.</li>
-<li>받는 곳: Supabase(서울) 서버를 거쳐 OpenRouter(미국). 말한 뜻을 고를 때는 AI 회사 TypeSafe(해외), 앞 기록을 고치는 말인지 볼 때는 AI 회사 Anthropic의 Claude Haiku 모델(Amazon 또는 Google의 해외 서버에서 실행)이 받습니다. 그 일에만 쓰며, 저장하지 않는 조건(zero data retention)으로 요청합니다.</li>
-<li>국외 이전: 위 문장을 말한 때에 암호화된 인터넷 연결(HTTPS)로 미국 등 해외에 보냅니다. 거부하려면 켜지 않거나 설정에서 「향상된 음성인식」을 끄면 됩니다. 거부해도 말하기와 기록은 그대로 되고, 못 알아들은 말을 AI가 다시 읽지 않을 뿐입니다.</li>
+<li>보내는 것: 폰의 인식 정확도가 낮은 한 문장의 글자(카드번호로 보이는 숫자는 지움)와 횟수를 세는 임의의 기기 번호. 직전 기록이 지출이고 정확도가 낮으면, 바로 앞 기록 하나의 이름, 금액, 통화, 결제 수단(카드·현금)도 보냅니다. 소리와 다른 기록은 보내지 않습니다.</li>
+<li>받는 곳: Supabase(서울) 서버를 거쳐 OpenRouter(미국). AI 회사 TypeSafe(해외)가 받아 말한 뜻과, 앞 기록을 바꿀지를 고릅니다. 그래도 정확도가 낮으면 Google의 Gemma 모델을 돌리는 Inworld(해외 서버)도 같은 내용을 받습니다. 그 일에만 쓰며, 저장하지 않는 조건(zero data retention)으로 요청합니다.</li>
+<li>국외 이전: 위 문장을 말한 때에 암호화된 인터넷 연결(HTTPS)로 미국 등 해외에 보냅니다. 거부하려면 켜지 않거나 설정에서 「향상된 음성인식」을 끄면 됩니다. 거부해도 말하기와 기록은 그대로 되고, 정확도가 낮은 말을 AI가 다시 읽지 않을 뿐입니다.</li>
 <li>AI의 답으로 기록을 저절로 바꾸지 않습니다. 바뀌기 전후를 보여 주고 누른 때만 바꿉니다.</li>
 <li>운영자는 문장과 앞 기록을 서버에 저장하지 않습니다. 남용을 막으려고 기기 번호, 알아볼 수 없게 바꾼 IP 주소, 요청 시각만 서버에 적고, 30일이 지난 것은 다음 요청 때 지웁니다.</li>
 </ul>
@@ -72,7 +72,7 @@
 
 <h1 id="en" lang="en">walkie-cashie privacy policy</h1>
 <div lang="en">
-<p class="note">Effective 2026-12-31. Operator: d12h studio. Contact: d12hstudio+voiceledger@gmail.com. The Korean text above is the authoritative version.</p>
+<p class="note">Effective 2027-01-01. Operator: d12h studio. Contact: d12hstudio+voiceledger@gmail.com. The Korean text above is the authoritative version.</p>
 <h2>If you don't sign in</h2>
 <ul>
 <li>Your trips, spending and cash records are stored only on your phone. We can't see them.</li>
@@ -99,8 +99,8 @@
 <h2>AI understanding (optional, Korean only)</h2>
 <ul>
 <li>Used only if you agree and turn it on. The app works without it, and you can turn it off in Settings at any time.</li>
-<li>What is sent: the text of one sentence your phone could not understand or that sounds like a correction (digits that look like card numbers removed) and a random device ID used to count requests. If the last record is an expense and the sentence sounds like a correction or was not understood, the name, amount, currency and payment method (card or cash) of the one record just before it are sent too. No audio and no other records.</li>
-<li>Where: through our Supabase server in Seoul to OpenRouter (United States). To work out what you meant, it goes to the AI company TypeSafe (outside South Korea); to check whether you are correcting the last record, to Anthropic's Claude Haiku model running on Amazon or Google servers (outside South Korea). It is used only for that, and we ask for zero data retention.</li>
+<li>What is sent: the text of one sentence your phone could not recognize accurately enough (digits that look like card numbers removed) and a random device ID used to count requests. If the last record is an expense and accuracy is low, the name, amount, currency and payment method (card or cash) of the one record just before it are sent too. No audio and no other records.</li>
+<li>Where: through our Supabase server in Seoul to OpenRouter (United States). It goes to the AI company TypeSafe (outside South Korea) to work out what you meant and whether the last record should change. If accuracy is still low, Inworld, which runs Google's Gemma model (servers outside South Korea), receives the same content. It is used only for that, and we ask for zero data retention.</li>
 <li>Transfer abroad: sent at the moment you say such a sentence, over an encrypted connection (HTTPS), to the United States and other countries. To refuse, don't turn it on, or turn off AI understanding in Settings. Recording works the same; only the AI second reading is skipped.</li>
 <li>An AI answer never changes a record by itself. You see before and after, and it changes only when you tap.</li>
 <li>We don't store the sentence or the record on our server. To prevent abuse, our server notes only the device ID, a scrambled form of your IP address and the time of the request. Entries older than 30 days are removed at the next request.</li>
